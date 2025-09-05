@@ -1,0 +1,2 @@
+Hej jeg er den første fil.
+Jeg er ikke på git endnu.
